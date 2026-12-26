@@ -2,7 +2,7 @@
 
 Code for the paper *When Decodable Grid States Fail to Compose* (Zhiyuan Tao, William & Mary).
 
-**Paper:** [arXiv:2612.37803](https://arxiv.org/abs/2612.37803)
+**Paper:** [arXiv:2612.37803](https://arxiv.org/abs/2612.37803) · **Project page:** [zhiyuantao623.github.io/decodable-grid-states](https://zhiyuantao623.github.io/decodable-grid-states/)
 
 Can a model compute the right intermediate result and still fail to use it? We study Transformers
 that execute sequences of operations on synthetic grids. On previously unseen pairs of familiar

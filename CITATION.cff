@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or build on these results, please cite the paper below."
+title: "grid-state-handoff: code for When Decodable Grid States Fail to Compose"
+type: software
+authors:
+  - family-names: Tao
+    given-names: Zhiyuan
+    affiliation: "William & Mary"
+    email: ztao01@wm.edu
+repository-code: "https://github.com/ZhiyuanTao623/grid-state-handoff"
+url: "https://zhiyuantao623.github.io/decodable-grid-states/"
+keywords:
+  - compositional generalization
+  - intermediate representations
+  - latent reasoning
+  - Transformers
+  - ARC
+  - length generalization
+  - probing
+preferred-citation:
+  type: article
+  title: "When Decodable Grid States Fail to Compose"
+  authors:
+    - family-names: Tao
+      given-names: Zhiyuan
+      affiliation: "William & Mary"
+  journal: "arXiv preprint arXiv:2612.37803"
+  year: 2026
+  month: 12
+  doi: "10.48550/arXiv.2612.37803"
+  url: "https://arxiv.org/abs/2612.37803"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.37803"
+      description: "arXiv identifier"
