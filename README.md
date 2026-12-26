@@ -88,6 +88,10 @@ hard-feedback loop, so the recurrent scratchpad did not use its step embedding a
 did in training. This is fixed, and the paper reports the corrected numbers (Appendix A.8,
 Table 15). The change affects only that control; the main executors use no step embedding.
 
+## License
+
+The code is released under the [MIT License](LICENSE).
+
 ## Citation
 
 ```bibtex

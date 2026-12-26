@@ -7,6 +7,7 @@ authors:
     given-names: Zhiyuan
     affiliation: "William & Mary"
     email: ztao01@wm.edu
+license: MIT
 repository-code: "https://github.com/ZhiyuanTao623/grid-state-handoff"
 url: "https://zhiyuantao623.github.io/decodable-grid-states/"
 keywords:
